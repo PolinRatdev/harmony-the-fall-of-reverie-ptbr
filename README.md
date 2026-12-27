@@ -90,6 +90,10 @@ Abra uma [issue](../../issues) com o capítulo/lugar, uma captura de tela e a fr
 
 Baixe **somente** pelas Releases deste repositório. O instalador é um arquivo `.bat` aberto — você pode ler tudo o que ele faz antes de rodar: ele não acessa a internet, não coleta nada e só copia os três arquivos da tradução para a pasta do jogo. O SHA-256 do pacote está na página da versão para conferência.
 
+## Outra tradução que merece ser conhecida
+
+Existe outra tradução PT-BR de fã do Harmony, feita pelo **Mattsu** (Matheus Martins), disponível no [Nexus Mods](https://www.nexusmods.com/harmonythefallofreverie/mods/3). Nosso projeto começou antes de sabermos da existência dela e foi traduzido diretamente do inglês do jogo, sem usar o trabalho dele como base. Talvez a dele seja até melhor que a nossa — é uma tradução completa e feita com muito carinho. Mantemos este projeto como projeto pessoal, e fica a critério de cada pessoa escolher a tradução que melhor lhe atende.
+
 ## Créditos
 
 - **Tradução e revisão PT-BR:** projeto de fã feito com auxílio de IA e revisão cuidadosa, glossário próprio e testes em jogo.
