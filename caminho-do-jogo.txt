@@ -1,0 +1,5 @@
+# Normalmente voce nao precisa mexer aqui: o instalador acha o jogo
+# sozinho pela Steam. Se ele nao encontrar, apague estas linhas e
+# escreva, numa linha so, o caminho da pasta do jogo. Exemplo:
+# D:\SteamLibrary\steamapps\common\Harmony The Fall of Reverie
+# (na Steam: botao direito no jogo > Gerenciar > Explorar arquivos locais)

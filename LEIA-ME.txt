@@ -1,0 +1,31 @@
+Harmony: The Fall of Reverie — Tradução PT-BR v1.0.0
+=====================================================
+
+Tradução completa de fã para o português brasileiro:
+14.096 textos (menu, interface, Codex, diálogos dos cinco
+atos e legendas das falas dubladas).
+Gratuita, sem fins lucrativos e sem ligação com a DON'T NOD.
+Feita a partir de uma cópia original da Steam, para uso em
+uma cópia original do jogo. Este pacote não contém o jogo.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Dê dois cliques em INSTALAR-TRADUCAO.bat.
+3. Abra o jogo, Settings -> Language, selecione Deutsch.
+   (A tradução ocupa o espaço do alemão; o inglês continua
+   intacto — selecione English para voltar.)
+
+COMO DESINSTALAR
+Dê dois cliques em DESINSTALAR.bat, ou apague os três
+arquivos HMY-Windows_P.* da pasta HMY\Content\Paks do jogo.
+
+Seus saves não são tocados. Nenhum arquivo original do
+jogo é modificado. Uma atualização oficial pode exigir
+reinstalar a tradução.
+
+Status honesto: menu, diálogos, Codex e narrador testados
+em jogo; as legendas das falas dubladas ainda não foram
+testadas 100% — feedback é muito bem-vindo!
+
+Dúvidas e erros: abra uma issue na página do projeto:
+https://github.com/PolinRatdev/harmony-the-fall-of-reverie-ptbr
